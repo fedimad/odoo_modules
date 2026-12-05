@@ -19,12 +19,12 @@ This module applies to companies based in Algeria.
     'author': 'feddad.imad@gmail.com',
     'depends': ['sale','contacts','base'],
     'data': [
-	    'security/ir.model.access.csv',
-        'data/wilayas_data.xml',
-        'data/commune_data.xml',
-        'views/res_commune.xml',
-        'views/res_country_state.xml',
-	    'views/res_partner.xml'
+	    # 'security/ir.model.access.csv',
+     #    'data/wilayas_data.xml',
+     #    'data/commune_data.xml',
+     #    'views/res_commune.xml',
+     #    'views/res_country_state.xml',
+	    # 'views/res_partner.xml'
     ],
     'images': ['static/description/banner.gif'],
 
