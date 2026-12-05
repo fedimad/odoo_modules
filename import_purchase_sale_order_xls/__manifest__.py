@@ -22,11 +22,11 @@
                 ],
     'data': [
 
-        'security/ir.model.access.csv',
+        # 'security/ir.model.access.csv',
 
-        'views/import_bc.xml',
+        # 'views/import_bc.xml',
 
-        'wizard/import_purchase_order.xml',
+        # 'wizard/import_purchase_order.xml',
         #'wizard/import_sale_order.xml',
     ],
 
